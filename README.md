@@ -1,5 +1,12 @@
 <div align="center">
 
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="mochi-dark.svg">
+    <img alt="Mochi, whose mood follows my commits" src="mochi-light.svg" width="830">
+  </picture>
+</p>
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Inam+Ul+Haq+%F0%9F%91%8B;AI+%26+ML+Engineer;Building+RAG+%26+Local+AI+Systems" alt="Typing SVG" />
 
 ### Building intelligent systems that turn documents, data & language into real outcomes
