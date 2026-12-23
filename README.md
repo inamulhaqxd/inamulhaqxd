@@ -7,7 +7,7 @@
   </picture>
 </p>
 
-### I build AI systems that read documents, find the right passage, and answer with citations
+### Machine learning models, LLM applications and AI agents, built and shipped
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/inam-ul-haq-471969264/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:inamulhaq12290@gmail.com)
@@ -22,53 +22,93 @@ Open to opportunities
 
 ## About Me
 
-I'm an AI/ML engineer. Most of my work is in retrieval-augmented generation: taking PDFs, policy documents and spreadsheets, extracting the text, and building search over it that an LLM can use to answer questions. I care about answers you can check, so my apps cite the passage they came from or say the answer isn't in the document.
+I'm an AI/ML engineer. I work across the field: training and evaluating machine learning models, building NLP and LLM applications, and turning both into apps people can open in a browser.
 
-Projects I'm working on:
-- **RAG** with Pinecone, Ollama, Groq and LangChain
-- **Local AI** that runs offline for sensitive documents
-- **ML and NLP apps** built with Python, FastAPI and Streamlit
+Most of my recent work is on enterprise documents: compliance audits, policy questions and RFP automation. Earlier projects cover the fundamentals, from prediction models on tabular data to text classifiers and simple EDA notebooks. I like the full path, from the dataset and model to the API and UI.
+
+What I work with:
+- **Machine learning:** scikit-learn, regression, classification, pipelines and evaluation
+- **NLP:** text classification, TF-IDF, embeddings, BERT
+- **LLM systems:** RAG, local models with Ollama, Pinecone, FAISS, LangChain, Groq
+- **App layer:** FastAPI, Streamlit, Next.js, React, Django, PostgreSQL, Docker
 
 ---
 
-## Featured Projects
+## Featured Work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Extracto AI
-**Local · Hallucination-free RFP PDF → Excel**
+### Compliance Audit System
+**PTA CTDISR · RAG + fine-tuned LLMs**
 
-Automatically reads technical specification PDFs and fills RFP Excel questionnaires with compliance answers and evidence citations — **100% offline** (Ollama).
+Enterprise compliance audit system that checks material against PTA CTDISR requirements.
 
-- Zero hallucination (`NOT_SPECIFIED` when unsure)
-- Hybrid search + local LLM verification
+- RAG pipeline with fine-tuned LLMs
+- FastAPI backend · React frontend
+- PostgreSQL + pgvector · Docker
+
+[![Repo](https://img.shields.io/badge/Repo-Compliance_Audit-238636?style=flat-square&logo=github)](https://github.com/inamulhaqxd/AI-Powered_PTA-CTDISR-Compliance-Audit-System)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### Extracto
+**Offline RFP PDF → Excel automation**
+
+Reads technical specification PDFs and fills RFP Excel questionnaires with answers and evidence citations, fully offline.
+
+- Runs local models through Ollama
+- Hybrid search and answer verification
 - FastAPI backend · Next.js dashboard · CLI
 
 [![Repo](https://img.shields.io/badge/Repo-Extracto-238636?style=flat-square&logo=github)](https://github.com/inamulhaqxd/Extracto)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-Local_LLM-111111?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Carrier Agent
+**AI agent for insurance carrier portals**
+
+A prototype assistant that signs in to carrier portals, finds client information, summarizes it and makes changes you approve.
+
+- Browser automation with Playwright
+- Confirmation step for every change
+- FastAPI backend · plain JS chat frontend
+
+[![Repo](https://img.shields.io/badge/Repo-carrier--agent-238636?style=flat-square&logo=github)](https://github.com/inamulhaqxd/carrier-agent)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
-### NTC RAG Chatbot
-**Policy Q&A over NTC regulations**
+### NTC Policy Chatbot
+**Questions over NTC policies and regulations**
 
-Retrieval-Augmented Generation chatbot for National Telecommunication Corporation policies, rules, and regulations.
+RAG chatbot that answers questions from National Telecommunication Corporation policies, rules and regulations.
 
-- PDF + OCR ingestion (PyMuPDF · Docling)
+- PDF and OCR ingestion (PyMuPDF, Docling)
 - Pinecone vector search · Ollama embeddings
-- Groq LLM for fast grounded answers
+- Groq for fast answers
 
 [![Repo](https://img.shields.io/badge/Repo-NTC--RAG--Chatbot-238636?style=flat-square&logo=github)](https://github.com/inamulhaqxd/NTC-RAG-Chatbot)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-![Ollama](https://img.shields.io/badge/Ollama-nomic--embed-111111?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat-square)
 
 </td>
 </tr>
@@ -79,43 +119,47 @@ Retrieval-Augmented Generation chatbot for National Telecommunication Corporatio
 ## More Projects
 
 <details open>
-<summary><b>Conversational AI & NLP</b></summary>
+<summary><b>Machine Learning & NLP</b></summary>
 <br/>
 
-| Project | Stack | Highlights |
-|:--------|:------|:-----------|
-| [**Context-Aware Chatbot**](https://github.com/inamulhaqxd/Contex-aware-chatbot) | LangChain · ChromaDB · Streamlit · Claude | Multi-turn memory + RAG over Wikipedia |
-| [**Health Chatbot**](https://github.com/inamulhaqxd/Health-chatbot) | Streamlit · Llama 3.1 · Hugging Face | [Live demo](https://health-chatbot-83z2f4hfy6pfz9xdzkzkbb.streamlit.app/) — safe general health Q&A |
-| [**News Classifier**](https://github.com/inamulhaqxd/News-classifier) | BERT · Hugging Face · AG News | Fine-tuned topic classification (World / Sports / Business / Sci-Tech) |
-| [**Email Spam Detection**](https://github.com/inamulhaqxd/Email-spam-detection-) | TF-IDF · Logistic Regression · Streamlit | [Live demo](https://spam-mails-dataset-dfmzswyja65jaxgzewvbps.streamlit.app/) with ROC & word insights |
-| [**Python AI Assistant**](https://github.com/inamulhaqxd/Python-AI-Asistant) | Streamlit · Groq · LLaMA | Generate · improve · fix · explain · convert code |
-
-</details>
-
-<details open>
-<summary><b>Predictive ML Apps</b></summary>
-<br/>
-
-| Project | Model | Live |
-|:--------|:------|:-----|
+| Project | Approach | Live |
+|:--------|:---------|:-----|
 | [**Diabetes Prediction**](https://github.com/inamulhaqxd/Diabeties-prediction-app) | Logistic Regression | [Demo](https://diabeties-prediction-app-xweinfrjkmwvrsq7mrjsdy.streamlit.app/) |
 | [**Heart Disease Prediction**](https://github.com/inamulhaqxd/Heart-disease-prediction-app) | Decision Tree + EDA dashboard | [Demo](https://4mtw4sahcs5onmma7mztux.streamlit.app/) |
 | [**Breast Cancer Prediction**](https://github.com/inamulhaqxd/Breast-cancer-prediction) | Scikit-learn · Wisconsin dataset | [Demo](https://breast-cancer-prediction-asq9j5bo28rhxklbt6bo5v.streamlit.app/) |
 | [**Laptop Price Predictor**](https://github.com/inamulhaqxd/laptop-price-predictor) | Regression · Streamlit dashboard | [Demo](https://laptop-price-predictor-b8gfqthfec3hkrjdqpwwyu.streamlit.app/) |
 | [**Google Stock Predictor**](https://github.com/inamulhaqxd/Stock-price-prediction-Google-) | Random Forest · yfinance | [Demo](https://bpnvcegfs37lsderxoswsg.streamlit.app/) |
 | [**Telco Churn Pipeline**](https://github.com/inamulhaqxd/Scikit-learn-Pipeline-API) | Scikit-learn Pipeline API | Production-style preprocessing + tuning |
+| [**Email Spam Detection**](https://github.com/inamulhaqxd/Email-spam-detection-) | TF-IDF · Logistic Regression · ROC and word insights | [Demo](https://spam-mails-dataset-dfmzswyja65jaxgzewvbps.streamlit.app/) |
+| [**News Classifier**](https://github.com/inamulhaqxd/News-classifier) | BERT fine-tune · Hugging Face · AG News | 4-class topic classification |
+| [**Dataset Exploration**](https://github.com/inamulhaqxd/Exploring-and-Visualizing-a-Simple-Dataset) | Pandas · notebooks | Loading, inspecting and visualizing a dataset |
+
+</details>
+
+<details open>
+<summary><b>Conversational AI & LLM Apps</b></summary>
+<br/>
+
+| Project | Stack | Highlights |
+|:--------|:------|:-----------|
+| [**Context-Aware Chatbot**](https://github.com/inamulhaqxd/Contex-aware-chatbot) | LangChain · ChromaDB · Streamlit · Claude | Multi-turn memory + RAG over Wikipedia |
+| [**Health Chatbot**](https://github.com/inamulhaqxd/Health-chatbot) | Streamlit · Llama 3.1 · Hugging Face | [Live demo](https://health-chatbot-83z2f4hfy6pfz9xdzkzkbb.streamlit.app/) — general health Q&A |
+| [**Python AI Assistant**](https://github.com/inamulhaqxd/Python-AI-Asistant) | Streamlit · Groq · LLaMA | Generate, improve, fix, explain and convert code |
+| [**NTC AI Project**](https://github.com/inamulhaqxd/NTC-AI-PROJECT) | FastAPI · FAISS · LLMs | Document retrieval and compliance analysis platform |
 
 </details>
 
 <details>
-<summary><b>Web & APIs</b></summary>
+<summary><b>Apps, Agents & Web</b></summary>
 <br/>
 
-| Project | Description |
-|:--------|:------------|
-| [**Portfolio**](https://github.com/inamulhaqxd/Portfolio) | Next.js 16 · Tailwind · Supabase — [inamtariq.vercel.app](https://inamtariq.vercel.app/) |
-| [**Student Management REST API**](https://github.com/inamulhaqxd/Student-managment-REST-API) | Django + DRF CRUD API |
-| [**Django Website**](https://github.com/inamulhaqxd/Django-WEBSITE) | Full-stack Django site |
+| Project | Stack | Notes |
+|:--------|:------|:------|
+| [**Portfolio**](https://github.com/inamulhaqxd/inam-portfolio) | Next.js 16 · Tailwind · Supabase · FastAPI admin | [inamtariq.vercel.app](https://inamtariq.vercel.app/) |
+| [**Chess**](https://github.com/inamulhaqxd/Chess) | FastAPI · Next.js | Chess game, human vs human first, AI opponent planned |
+| [**City Helper System**](https://github.com/inamulhaqxd/City-Helper-System) | Dart | City helper app |
+| [**Django Website**](https://github.com/inamulhaqxd/Django-WEBSITE) | Django | Full-stack Django site |
+| [**Student Management REST API**](https://github.com/inamulhaqxd/Student-managment-REST-API) | Django REST Framework | CRUD API |
 
 </details>
 
@@ -130,14 +174,19 @@ Retrieval-Augmented Generation chatbot for National Telecommunication Corporatio
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" alt="Pinecone"/>
-  <img src="https://img.shields.io/badge/Ollama-Local_AI-111111?style=for-the-badge" alt="Ollama"/>
+  <img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge" alt="Ollama"/>
   <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq"/>
+  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" alt="Pinecone"/>
+  <img src="https://img.shields.io/badge/FAISS-4B8BBE?style=for-the-badge" alt="FAISS"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
 </p>
@@ -161,17 +210,15 @@ Retrieval-Augmented Generation chatbot for National Telecommunication Corporatio
 
 ## Currently Exploring
 
-```text
-▸ Advanced RAG (hybrid search · re-ranking · citation grounding)
-▸ Local-first LLM apps for enterprise document automation
-▸ Production ML pipelines & evaluation harnesses
-```
+- Fine-tuning and evaluating language models
+- AI agents that use tools and browsers with clear guardrails
+- Taking ML models and LLM apps from local demo to deployed service
 
 ---
 
 <div align="center">
 
-### Let's build something intelligent together
+### Get in touch
 
 [![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/inam-ul-haq-471969264/)
 [![Email](https://img.shields.io/badge/Email_Me-inamulhaq12290@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:inamulhaq12290@gmail.com)
