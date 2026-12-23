@@ -9,7 +9,10 @@
 
 ### I build AI systems that read documents, find the right passage, and answer with citations
 
-[LinkedIn](https://www.linkedin.com/in/inam-ul-haq-471969264/) · [Email](mailto:inamulhaq12290@gmail.com) · [Portfolio](https://inamtariq.vercel.app/) · [GitHub](https://github.com/inamulhaqxd)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/inam-ul-haq-471969264/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:inamulhaq12290@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://inamtariq.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/inamulhaqxd)
 
 Open to opportunities
 
@@ -20,8 +23,6 @@ Open to opportunities
 ## About Me
 
 I'm an AI/ML engineer. Most of my work is in retrieval-augmented generation: taking PDFs, policy documents and spreadsheets, extracting the text, and building search over it that an LLM can use to answer questions. I care about answers you can check, so my apps cite the passage they came from or say the answer isn't in the document.
-
-Mochi, the small creature at the top, follows my GitHub commits. He naps when I've been away, hops when I've had a busy day, and changes outfit with his mood. He's open source: [sohamd22/mochi-github](https://github.com/sohamd22/mochi-github).
 
 Projects I'm working on:
 - **RAG** with Pinecone, Ollama, Groq and LangChain
