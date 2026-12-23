@@ -9,7 +9,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Inam+Ul+Haq+%F0%9F%91%8B;AI+%26+ML+Engineer;Building+RAG+%26+Local+AI+Systems" alt="Typing SVG" />
 
-### Building intelligent systems that turn documents, data & language into real outcomes
+### AI/ML Engineer building grounded RAG systems, local LLMs & end-to-end ML products
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/inam-ul-haq-471969264/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:inamulhaq12290@gmail.com)
@@ -27,9 +27,11 @@
 
 ## About Me
 
-AI/ML Engineer focused on **RAG systems**, **local LLMs**, and **end-to-end ML products**. I design grounded retrieval pipelines, hallucination-resistant document automation, and production-ready Streamlit / FastAPI apps — from PDF ingestion to deployed UIs.
+I'm **Inam Ul Haq**, an AI/ML Engineer building **RAG systems**, **local LLMs**, and **end-to-end ML products**. I design grounded retrieval pipelines, hallucination-resistant document automation, and production-ready Streamlit / FastAPI apps — from PDF ingestion to deployed UIs.
 
-Currently shipping systems around:
+The little guy up top is **Mochi** — he naps when I'm away, gets curious on quiet days, and hops when I ship a lot. His mood and outfit follow my recent commits, so a pencil behind his ear means I've been busy. He's open source: [sohamd22/mochi-github](https://github.com/sohamd22/mochi-github).
+
+Right now I'm building around:
 - **Retrieval-Augmented Generation** (Pinecone · Ollama · Groq · LangChain)
 - **Offline / local AI** for privacy-sensitive document workflows
 - **Classical ML & NLP** apps with live demos
