@@ -7,17 +7,11 @@
   </picture>
 </p>
 
-### Building AI that turns documents, data & language into real outcomes
+### I build AI systems that read documents, find the right passage, and answer with citations
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/inam-ul-haq-471969264/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:inamulhaq12290@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://inamtariq.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/inamulhaqxd)
+[LinkedIn](https://www.linkedin.com/in/inam-ul-haq-471969264/) · [Email](mailto:inamulhaq12290@gmail.com) · [Portfolio](https://inamtariq.vercel.app/) · [GitHub](https://github.com/inamulhaqxd)
 
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=inamulhaqxd&style=flat-square&color=58A6FF)
-![Hireable](https://img.shields.io/badge/Status-Open%20to%20Opportunities-2ea44f?style=flat-square)
+Open to opportunities
 
 </div>
 
@@ -25,14 +19,14 @@
 
 ## About Me
 
-I build grounded AI systems — **RAG pipelines**, **local LLMs**, and **end-to-end ML products** — that turn messy documents into reliable, verifiable outcomes. From PDF ingestion and hybrid retrieval to production-ready FastAPI / Streamlit / Next.js apps, I care about answers that cite their evidence and say "I don't know" when they should.
+I'm an AI/ML engineer. Most of my work is in retrieval-augmented generation: taking PDFs, policy documents and spreadsheets, extracting the text, and building search over it that an LLM can use to answer questions. I care about answers you can check, so my apps cite the passage they came from or say the answer isn't in the document.
 
-**Mochi**, the little guy above, follows my commits: he naps when I'm away, gets curious on quiet days, and hops when I ship a lot. His mood and outfit track my recent activity — pencil behind the ear means I've been busy. He's open source: [sohamd22/mochi-github](https://github.com/sohamd22/mochi-github).
+Mochi, the small creature at the top, follows my GitHub commits. He naps when I've been away, hops when I've had a busy day, and changes outfit with his mood. He's open source: [sohamd22/mochi-github](https://github.com/sohamd22/mochi-github).
 
-What I'm building around:
-- **Retrieval-Augmented Generation** (Pinecone · Ollama · Groq · LangChain)
-- **Offline / local AI** for privacy-sensitive document workflows
-- **Classical ML & NLP** apps with live demos
+Projects I'm working on:
+- **RAG** with Pinecone, Ollama, Groq and LangChain
+- **Local AI** that runs offline for sensitive documents
+- **ML and NLP apps** built with Python, FastAPI and Streamlit
 
 ---
 
